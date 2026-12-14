@@ -23,6 +23,7 @@ ASCII animation turns characters and symbols into moving art — from old-school
 - [asciimation.co.nz](http://www.asciimation.co.nz) - Classic ASCII animation of Star Wars, by Simon Jansen. A landmark in ASCII animation history.
 - [Playscii](http://vectorpoem.com/playscii/) - Open source ASCII/ANSI art and animation editor.
 - [PabloDraw](http://picoe.ca/products/pablodraw/) - ANSI and ASCII art editor with real-time collaboration.
+- [AsciiMaker](https://asciimaker.app/) - Free client-side browser tool that converts images and animated GIFs into ASCII, Block, and Braille art locally without uploads.
 
 ## CLI Tools
 
